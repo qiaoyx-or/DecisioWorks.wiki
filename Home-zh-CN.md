@@ -24,6 +24,7 @@ DecisioWorks 是面向智能制造生产决策的基础能力工具包。它连�
 - 准备接入数据：[标准化数据接口](Standardized-Data-Interface-zh-CN)
 - 对照行业问题：[制造业行业痛点与能力映射](Global-Manufacturing-Pain-Points-and-Capability-Mapping-zh-CN)
 - 规划验证路径：[价值验证与采用框架](Value-Validation-and-Adoption-Framework-zh-CN)
+- 系统了解产品与解决方案：[白皮书](Whitepapers-zh-CN)
 
 ## 能力主线
 
@@ -50,4 +51,4 @@ DecisioWorks 以可计算业务为起点。数据来源、规则配置、动作�
 
 实施时可以从一个小场景开始，保留基线、调整配置、运行证据和人工复盘，再决定是否扩大数据、场景和系统集成范围。
 
-继续阅读：[设计原则与差异化](Design-Principles-and-Differentiation-zh-CN) · [场景学习指南](Scenario-Tutorial-Index-zh-CN) · [术语表](Glossary-zh-CN)
+继续阅读：[白皮书](Whitepapers-zh-CN) · [设计原则与差异化](Design-Principles-and-Differentiation-zh-CN) · [场景学习指南](Scenario-Tutorial-Index-zh-CN) · [术语表](Glossary-zh-CN)

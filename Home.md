@@ -24,6 +24,7 @@ DecisioWorks is a manufacturing production-decision capability toolkit. It conne
 - Prepare business data: [Standardized Data Interface](Standardized-Data-Interface)
 - Compare industry concerns: [Industry Pain Points and Capability Mapping](Global-Manufacturing-Pain-Points-and-Capability-Mapping)
 - Plan a validation: [Value Validation and Adoption Framework](Value-Validation-and-Adoption-Framework)
+- Read the complete product and solution narratives: [Whitepapers](Whitepapers)
 
 ## The capability path
 
@@ -50,4 +51,4 @@ DecisioWorks starts with computable business semantics. Data sources, rule confi
 
 Start with one bounded scenario, retain the baseline, adjusted configuration, run evidence, and human review, and then decide whether to expand data, scope, and integration.
 
-Continue with [Design Principles and Differentiation](Design-Principles-and-Differentiation), the [Scenario Learning Guide](Scenario-Tutorial-Index), and the [Glossary](Glossary).
+Continue with the [Whitepapers](Whitepapers), [Design Principles and Differentiation](Design-Principles-and-Differentiation), the [Scenario Learning Guide](Scenario-Tutorial-Index), and the [Glossary](Glossary).

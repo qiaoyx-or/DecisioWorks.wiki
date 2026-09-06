@@ -9,6 +9,7 @@
 - [Quick Start](Quick-Start) / [快速开始](Quick-Start-zh-CN)
 - [Documentation Map](Documentation-Map) / [文档地图](Documentation-Map-zh-CN)
 - [Research and Commercial Editions](Research-and-Commercial-Editions) / [研究版与商业版](Research-and-Commercial-Editions-zh-CN)
+- [Whitepapers](Whitepapers) / [白皮书](Whitepapers-zh-CN)
 
 ## Value / 场景与价值
 
