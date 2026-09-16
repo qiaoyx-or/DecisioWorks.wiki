@@ -17,6 +17,8 @@ DecisioWorks is a manufacturing production-decision capability toolkit. It conne
 
 ## Start by task
 
+- Learn through production problems: [Learning Center](Learning-Center), with eight topics, 24 lessons and four worksheets.
+
 - Understand the product: [What Is DecisioWorks](What-Is-DecisioWorks)
 - Run it for the first time: [Quick Start](Quick-Start)
 - Understand data value: [Production-Decision Data Assets](Production-Decision-Data-Assets)

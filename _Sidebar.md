@@ -13,6 +13,8 @@
 
 ## Value / 场景与价值
 
+- [Learning Center](Learning-Center) / [学习中心](Learning-Center-zh-CN): 8 topics / 8 个专题
+
 - [Typical Value Entry Scenarios](Typical-Value-Entry-Scenarios) / [典型价值进入场景](Typical-Value-Entry-Scenarios-zh-CN)
 - [Production-Decision Data Assets](Production-Decision-Data-Assets) / [生产决策数据资产](Production-Decision-Data-Assets-zh-CN)
 - [Industry Pain Points and Capability Mapping](Global-Manufacturing-Pain-Points-and-Capability-Mapping) / [行业痛点与能力映射](Global-Manufacturing-Pain-Points-and-Capability-Mapping-zh-CN)

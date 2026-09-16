@@ -8,6 +8,8 @@
 
 ## 第一阶段：完成一次完整运行
 
+实际运行前，可以先从[学习中心](Learning-Center-zh-CN)阅读案例并完成练习，尤其是[专题 D：从真实记录读懂计划](Learning-Topic-D-Read-Real-Planning-Cases-zh-CN)。课程区分教学算例与已有运行记录，并提供配置说明和工作表。
+
 1. [快速开始](Quick-Start-zh-CN)：启动 Web 驾驶舱并完成首次检查。
 2. [端到端场景演练](End-to-End-Scenario-Walkthrough-zh-CN)：选择 SolverReady 数据集，完成基线、调整和重算。
 3. [价值验证与采用框架](Value-Validation-and-Adoption-Framework-zh-CN)：把运行结果转成 Go、Adjust 或 Stop 判断。
