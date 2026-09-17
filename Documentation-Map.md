@@ -15,7 +15,7 @@ This Wiki is organized around reader tasks rather than repository folders.
 
 ## Three shortest routes
 
-For guided study, use the [Learning Center](Learning-Center). Choose a task-based path through eight topics, work through 24 lessons, and retain the four worksheets as records of your decisions.
+For guided study, use the [Learning Center](https://github.com/qiaoyx-or/decisioworks/wiki/Learning-Center). Choose a task-based path through eight topics, work through 24 lessons, and retain the four worksheets as records of your decisions.
 
 **Manufacturers:** scenarios and pain points → typical value entry scenarios → value validation → stamping case → Web cockpit.
 

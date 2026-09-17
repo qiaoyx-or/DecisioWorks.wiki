@@ -34,10 +34,10 @@ Before posting an issue in a public repository, forum, or group, remove customer
 1. Confirm that the operating system, Python, and dependency versions match the current release documentation.
 2. Confirm release-file integrity and verify that the runtime recognizes the license state.
 3. Confirm dataset readiness, scenario identifiers, and allowed parameter ranges.
-4. Use the error code to distinguish data errors, infeasibility, timeout, runtime-component failure, and license failure.
+4. Use the error code to distinguish data errors, no feasible solution found, proven infeasibility, a time limit reached, runtime-component failure, and license failure.
 5. Retain the error code, diagnostic ID, runtime configuration, timestamp, and necessary redacted logs.
 
-Infeasibility, reaching the solve-time limit, and a process failure are distinct states. Check the status code and result fields before deciding whether to adjust data, constraints, parameters, or the runtime environment.
+No feasible solution found is distinct from proven infeasibility. At the time limit, check whether a feasible candidate exists; investigate process failures separately. Check the status code and result fields before deciding whether to adjust data, constraints, parameters, or the runtime environment.
 
 ## Submitting a support request
 

@@ -19,7 +19,7 @@ This separation lets business, decision, model, algorithm, and presentation conc
 
 ## Layers govern change, not just directories
 
-Each module owns a stable class of concerns: `data_layer` handles data changes, actions and execution handle workflow changes, the objective system handles management preferences, marginal control handles site rules, `planning_system` handles linkage, and adapters plus GOCK handle model evolution.
+Each module owns a stable class of concerns: `data_layer` handles data changes, actions and execution handle workflow changes, the objective system handles management preferences, operational rule control (`marginal_control`) handles site rules, `planning_system` handles linkage, and adapters plus GOCK handle model evolution.
 
 This separation makes issues diagnosable, capabilities testable, and partner extensions practical. When a scenario changes, the responsible module can change while other capabilities remain reusable through stable interfaces.
 

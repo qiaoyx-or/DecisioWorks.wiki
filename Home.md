@@ -17,7 +17,7 @@ DecisioWorks is a manufacturing production-decision capability toolkit. It conne
 
 ## Start by task
 
-- Learn through production problems: [Learning Center](Learning-Center), with eight topics, 24 lessons and four worksheets.
+- Learn through production problems: [Learning Center](https://github.com/qiaoyx-or/decisioworks/wiki/Learning-Center), with eight topics, 24 lessons and four worksheets.
 
 - Understand the product: [What Is DecisioWorks](What-Is-DecisioWorks)
 - Run it for the first time: [Quick Start](Quick-Start)
@@ -26,7 +26,7 @@ DecisioWorks is a manufacturing production-decision capability toolkit. It conne
 - Prepare business data: [Standardized Data Interface](Standardized-Data-Interface)
 - Compare industry concerns: [Industry Pain Points and Capability Mapping](Global-Manufacturing-Pain-Points-and-Capability-Mapping)
 - Plan a validation: [Value Validation and Adoption Framework](Value-Validation-and-Adoption-Framework)
-- Read the complete product and solution narratives: [Whitepapers](Whitepapers)
+- Read the complete product and solution narratives: [Whitepapers](https://github.com/qiaoyx-or/decisioworks/wiki/Whitepapers)
 
 ## The capability path
 
@@ -53,4 +53,4 @@ DecisioWorks starts with computable business semantics. Data sources, rule confi
 
 Start with one bounded scenario, retain the baseline, adjusted configuration, run evidence, and human review, and then decide whether to expand data, scope, and integration.
 
-Continue with the [Whitepapers](Whitepapers), [Design Principles and Differentiation](Design-Principles-and-Differentiation), the [Scenario Learning Guide](Scenario-Tutorial-Index), and the [Glossary](Glossary).
+Continue with the [Whitepapers](https://github.com/qiaoyx-or/decisioworks/wiki/Whitepapers), [Design Principles and Differentiation](Design-Principles-and-Differentiation), the [Scenario Learning Guide](Scenario-Tutorial-Index), and the [Glossary](Glossary).

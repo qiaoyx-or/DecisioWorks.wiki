@@ -36,7 +36,9 @@ Open `http://127.0.0.1:8765/`. If the port is occupied, choose another available
 3. Inspect input tables, major relationships, solving time, and thread settings.
 4. Run the baseline and wait for a completed or explicit failure state.
 5. Inspect planning results, aggregate metrics, object-level analysis, and objective-material audit.
-6. Change one objective, rule, or resource parameter, rerun, and compare the outcome.
+6. If the page offers editable objective weights, change one within its permitted range, rerun, and compare. If the scenario uses fixed objectives, complete the baseline review first.
+
+Available controls depend on the scenario, capability and license. Use the controls and limits actually shown for solving time, threads and other run parameters. Change business rules, work centers or resource calendars in the relevant data or orchestration recipe, then reload through the dataset's supported loading path before running again. Scenario Lab's data tables are not a general-purpose editor.
 
 A page opening successfully is not sufficient. A successful first run means that data is visible, the run reaches a terminal state, results are available, and the observed differences can be explained.
 

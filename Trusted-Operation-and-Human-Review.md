@@ -12,7 +12,7 @@ Confirm data version, horizon, unit, source, relationship closure, constraints, 
 
 ## During a run
 
-Retain recipe, capability version, solver configuration, timestamps, and status. Return stable error codes for data, licensing, parameter, and runtime failures. Public responses should provide a diagnostic ID and the minimum redacted guidance required for action. Distinguish timeout, infeasibility, and empty output.
+Retain recipe, capability version, solver configuration, timestamps, and status. Return stable error codes for data, licensing, parameter, and runtime failures. Public responses should provide a diagnostic ID and the minimum redacted guidance required for action. Distinguish a time limit reached, no feasible solution found, proven infeasibility, and empty output, and check whether a usable candidate exists.
 
 ## After a run
 

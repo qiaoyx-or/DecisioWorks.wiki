@@ -35,7 +35,9 @@ Place delivery, shifts, capacity, and planning results on a consistent time axis
 - **ContractReady**: structure, fields, and basic semantics are identifiable;
 - **ModelReady**: business objects, relationships, and structural constraints can construct a model;
 - **SolverReady**: data, objectives, and runtime parameters can enter the real solving chain;
-- **ReviewReady**: results can be traced to orders, resources, operations, or time units and reviewed by business owners.
+- **DecisionReady**: results, units, applied rules, and object relationships support business review and decision-making.
+
+These names describe staged acceptance, consistent with the framework in [Data readiness and validation](Data-Readiness-and-Validation). They are not a fixed set of states returned by every API. Relationship checks also need the separate RelationReady acceptance step. SolverReady means the selected entry point's solving prerequisites have been met; a real run and business review must still establish feasibility and suitability for execution. Order-level review requires a link or allocation between orders and results.
 
 Each state is a risk finding that directs the next investment.
 

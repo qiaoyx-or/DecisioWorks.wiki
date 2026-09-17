@@ -27,6 +27,9 @@
 
 ## Data and Operation / 数据与运行
 
+- [Data Interface Guide](Interface-Guide) / [标准化数据接口语义详解](Interface-Guide-zh-CN)
+- [Complete Field Reference](Interface-Fields) / [完整字段参考](Interface-Fields-zh-CN)
+
 - [Standardized Data Interface](Standardized-Data-Interface) / [标准化数据接口](Standardized-Data-Interface-zh-CN)
 - [ERP/MES Data Mapping Guide](ERP-MES-Data-Mapping-Guide) / [ERP/MES 数据映射指南](ERP-MES-Data-Mapping-Guide-zh-CN)
 - [Data Readiness and Validation](Data-Readiness-and-Validation) / [数据准备与校验](Data-Readiness-and-Validation-zh-CN)

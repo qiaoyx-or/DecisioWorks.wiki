@@ -14,22 +14,38 @@ DecisioWorks gives manufacturers, consultants, integrators, industrial platforms
 | Consultant | diagnosis, option comparison, improvement path | templates, baseline/rerun, evidence report |
 | Integrator | ERP/MES/WMS access, deployment, operations | mapping, APIs, standard actions, licensing |
 | Industry software partner | domain UI, workflow, customer application | registry, recipes, adapters |
-| Industrial park/platform | scenario organization and pilot coordination | Research Edition, scenario list, validation framework |
+| Industrial park/platform | scenario organization, manufacturer outreach, and pilot coordination | Research Edition demonstrations, scenario list, validation framework |
 | AI Agent developer | assisted mapping, configuration, invocation, explanation | AI-oriented docs, standard actions, run evidence |
 
 ## Intake checklist
 
-Capture scope, decision frequency, owner, sources, update mode, confidentiality, current planning method, manual corrections, objectives, structural constraints, shop-floor rules, measures, existing systems, deployment environment, interfaces, license needs, validation period, delivery boundary, support, and exit criteria.
+1. Define the scenario scope, decision frequency, and responsible person.
+2. Identify data sources, update methods, confidentiality requirements, and sample data.
+3. Describe current planning methods, manual adjustments, and known problems.
+4. Specify objectives, structural constraints, shop-floor rules, and evaluation metrics.
+5. Record existing systems, deployment conditions, interfaces, and licensing needs.
+6. Agree on the validation period, delivery responsibilities, support arrangements, and exit criteria.
 
 ## Four stages
 
-1. **Scenario discovery**: reduce a broad requirement to a decision problem with explicit inputs, outputs, and accountable evaluation.
-2. **Data and capability preparation**: complete mapping, interface checks, SolverReady checks, and extension selection.
-3. **Baseline and adjusted validation**: compare runs and produce a business review record.
-4. **Integration and operation**: connect stable capabilities to business applications and establish versioning, access, monitoring, support, and iteration.
+### 1. Scenario discovery
+
+Reduce a broad requirement to a decision problem that can be reviewed. Define its business objects, inputs, outputs, and responsibility for evaluating the result.
+
+### 2. Data and capability preparation
+
+Complete source-data mapping, standard-interface validation, and SolverReady checks. Select existing capabilities or identify the extension points that the scenario needs.
+
+### 3. Baseline and adjusted validation
+
+Run a baseline, then adjust objectives, rules, or resource settings. Retain the before-and-after comparison and the business review record.
+
+### 4. Integration and operation
+
+Connect stable capabilities to business systems or partner applications. Establish versioning, access control, monitoring, support, and a process for continued iteration.
 
 ## Recommended deliverables
 
-Provide a scenario description, mapping table, configuration list, run evidence, result interpretation, known limitations, integration guide, tests, training material, and iteration backlog. Deliverables should help the manufacturer understand and maintain decision knowledge, not merely receive a UI or black-box endpoint.
+Provide a scenario description, mapping table, configuration list, run evidence, result interpretation, known limitations, integration guide, test records, training material, and an iteration backlog. These deliverables should help the manufacturer understand, use, and maintain its decision knowledge.
 
 Continue with [Ecosystem Overview](Ecosystem-Overview) and [ERP/MES Data Mapping Guide](ERP-MES-Data-Mapping-Guide).

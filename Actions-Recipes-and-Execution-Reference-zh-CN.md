@@ -10,7 +10,7 @@
 
 | 动作 | 关键输入 | 关键输出 | 状态 |
 |---|---|---|---|
-| `data_acquisition` | `source`、类型、校验配置 | `business_data`、数据合同元数据 | 已实现 |
+| `data_acquisition` | `source`、类型、校验配置 | `business_data`、数据接口规范元数据 | 已实现 |
 | `constraint_parsing` | 业务数据、`engine_type` | 生产引擎、结构化约束 | 已实现 |
 | `objective_construction` | 目标项、方向、权重 | 目标系统、原始与治理后权重 | 已实现 |
 | `solution_generation` | 生产引擎、求解参数 | 计划结果、候选方案 | 已实现 |
@@ -22,14 +22,14 @@
 | `disturbance_detection` | 事件或状态变化 | 扰动列表 | 规划中 |
 | `collaborative_reconstruction` | 局部决策 | 协同候选方案 | 规划中 |
 
-规划中动作不得在对外材料中描述为已完成能力。
+标记为“规划中”的动作尚未提供可调用实现。编写可执行配方时，应选择已实现并已注册的动作。
 
 ## 配方顶层字段
 
 | 字段 | 用途 | 检查重点 |
 |---|---|---|
 | `recipe_version` | 配方结构版本 | 与产品发行版本分别管理 |
-| `name/purpose` | 稳定标识和业务目的 | 不写内部开发过程 |
+| `name/purpose` | 稳定标识和业务目的 | 名称可识别，说明清楚对应的业务任务 |
 | `register` | 注册能力函数 | 点分路径必须存在且可调用 |
 | `pipeline` | 标准动作顺序 | 动作已注册并可解析 |
 | `context.inputs` | 数据、生产、目标和规则配置 | 使用发行目录相对路径 |

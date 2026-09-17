@@ -34,7 +34,13 @@ Start with feasibility, fulfillment, shortage, and load, then drill down to time
 
 ## 6. Adjust and rerun
 
-Change only a small number of objectives, rules, or resource parameters. Compare improvements, trade-offs, affected objects, structural effects, objective effects, and feedback candidates.
+Choose the correct editing path, change only a few conditions at a time, and record why:
+
+- Editable objective weights: change a weight within the displayed range and rerun. For fixed-objective scenarios, review the baseline first.
+- Run parameters such as solving time and threads: use only the controls offered by the current page and respect scenario and license limits.
+- Business rules, work centers or resource calendars: edit the relevant data or orchestration recipe, save a new version, then reload through the dataset's supported loading path. Read-only data tables do not provide these editing controls.
+
+After rerunning, compare improvements, trade-offs, affected work centers or orders, structural effects, objective effects, and candidates for the next PlanBias or PlanSignal.
 
 ## 7. Produce a review record
 

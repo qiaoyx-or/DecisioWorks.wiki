@@ -8,7 +8,7 @@ This guide organizes learning around input data, constraint configuration, execu
 
 ## Stage 1: Complete one full run
 
-For case reading and exercises before execution, start with the [Learning Center](Learning-Center), particularly [Topic D: Read Plans through Recorded Cases](Learning-Topic-D-Read-Real-Planning-Cases). The lessons distinguish worked exercises from recorded runs and link to configuration details and worksheets.
+For case reading and exercises before execution, start with the [Learning Center](https://github.com/qiaoyx-or/decisioworks/wiki/Learning-Center), particularly [Topic D: Read Plans through Recorded Cases](https://github.com/qiaoyx-or/decisioworks/wiki/Learning-Topic-D-Read-Real-Planning-Cases). The lessons distinguish worked exercises from recorded runs and link to configuration details and worksheets.
 
 1. [Quick Start](Quick-Start): start the Web cockpit and complete the first-run checks.
 2. [End-to-End Scenario Walkthrough](End-to-End-Scenario-Walkthrough): select a SolverReady dataset and complete baseline, adjustment, and rerun.

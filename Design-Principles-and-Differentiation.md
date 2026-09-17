@@ -22,7 +22,7 @@ Master planning, scheduling, material readiness, and local control each handle t
 
 ### Explicit objectives and rules
 
-The objective system governs reusable concerns such as delivery, inventory, workload, waiting, and changeovers. Marginal control expresses site-specific experience, bottlenecks, and balancing rules. Solver behavior can therefore be configured, inspected, and reviewed.
+The objective system governs reusable concerns such as delivery, inventory, workload, waiting, and changeovers. Operational rule control (`marginal_control`) expresses site-specific experience, bottlenecks, and balancing rules. Solver behavior can therefore be configured, inspected, and reviewed.
 
 ### Standard actions and capability orchestration
 
