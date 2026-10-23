@@ -118,7 +118,7 @@ Execution Layer
 | **Decision Consensus** | 协同决策共识机制 | 多主体形成统一决策结果的方法 |
 | **Decision Governance** | 决策治理机制 | 决策授权、审计和追责机制 |
 | **Decision Validation** | 决策验证机制 | 决策可行性验证机制 |
-| **Edge-Based Constraint Expression** | 基于边缘的约束表达 | 对约束边界和偏好的结构化表达方法 |
+| **Margin-Based Constraint Expression** | 基于边缘的约束表达 | 对约束边界和偏好的结构化表达方法 |
 
 ---
 
@@ -198,7 +198,7 @@ Decision Consensus
 | Decision Runtime | 决策运行 | 支撑持续决策场景 |
 | Decision Consensus | 协同决策 | 支撑多主体协调机制 |
 | Decision Governance | 决策治理与审计 | 支撑授权与责任边界 |
-| Edge-Based Constraint Expression | 约束表达 | 支撑统一约束描述 |
+| Margin-Based Constraint Expression | 约束表达 | 支撑统一约束描述 |
 
 ---
 
